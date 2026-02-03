@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+    </body>
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;600;700;900&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel=<link
+        href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+</head>
+
+<body>
+    <!-- ===== HEADER ===== -->
+    <header class="sticky top-0 z-50 bg-white border-b border-gray-200">
+        <div class="flex items-center justify-between px-6 py-4">
+            <!-- Logo -->
+            <a href="index.html" class="text-3xl font-bold text-[#3d2b1f]">NaJo</a>
+
+            <!-- Desktop Nav -->
+            <nav class="items-center hidden gap-8 md:flex">
+                <a href="Menu.html" class="hover:text-[#cf3617]">Menu</a>
+                <a href="Services.html" class="hover:text-[#cf3617]">Services</a>
+                <a href="Contact.html" class="hover:text-[#cf3617]">Contact</a>
+                <a href="reserve.html">
+                    <button class="bg-[#cf3617] text-white px-5 py-2 rounded-lg hover:bg-[#4a0e0e] transition">
+                        Reserve
+                    </button>
+                </a>
+            </nav>
+
+            <!-- Hamburger -->
+            <button id="menuBtn" class="text-3xl md:hidden">
+                ☰
+            </button>
+        </div>
+    </header>
+    <!-- Overlay -->
+    <div id="overlay" class="fixed inset-0 z-40 hidden bg-black/50 backdrop-blur-sm">
+    </div>
+
+    <!-- Mobile Menu -->
+    <nav id="mobileMenu"
+        class="fixed top-0 left-0 z-50 flex flex-col items-center justify-center w-full h-full gap-8 text-xl font-semibold text-white transition-transform duration-300 -translate-x-full bg-[#3d2b1f]">
+
+        <button id="closeBtn" class="absolute text-3xl top-6 right-6">✕</button>
+
+        <a href="Menu.html" class="hover:text-[#cf3617]">Menu</a>
+        <a href="Services.html" class="hover:text-[#cf3617]">Services</a>
+        <a href="Contact.html" class="hover:text-[#cf3617]">Contact</a>
+        <a href="reserve.html">
+            <button class="px-6 py-3 mt-4 text-white rounded-lg bg-[#cf3617] hover:bg-[#4a0e0e]">
+                Reserve
+            </button>
+        </a>
+    </nav>
+
+    <div class="@container mb-6">
+        <div class="@[480px]:px-4 @[480px]:py-3">
+            <div class="bg-cover bg-center flex flex-col justify-end overflow-hidden bg-background-light dark:bg-background-dark @[480px]:rounded-xl min-h-80 shadow-lg"
+                data-alt="Interior view of an elegant restaurant dining room"
+                style='background-image: linear-gradient(0deg, rgba(33, 20, 17, 0.7) 0%, rgba(33, 20, 17, 0) 50%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuC4UcABnvuAIXh_umi3MHB1jc8c_85AqZraJqoV248zWwevr6wM1dC5YbSf2C9XziiT7AcuGSdm33csW82Rozlnp1GTTbxBiFWLlPIZ1hS1gqPlVUiPqeRXCZ6THvxEK6Jfc0mhlDGiWpux86cEzfWt2b6jiNA4cc-ZXE7P0qZVpUlxRks1JZBJ8NhQre2dyL1_BpPPrEoiGwf8rmvzHO3Mz2bR4Ov0T8CHdbirImqsFE3PMoFgq2L-muzbpW1Ebw1BfPQ4vYqZcmM");'>
+                <div class="flex flex-col gap-2 p-8">
+                    <h1 class="text-white tracking-light text-[40px] font-black leading-tight">Services &amp; Private
+                        Events</h1>
+                    <p class="text-lg text-white/90 max-w-150">Creating unforgettable memories with traditional
+                        hospitality and gourmet excellence.</p>>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Section: Private Events -->
+    <div class="flex flex-col gap-10 px-4 py-10 @container border-b border-[#f3e9e7] dark:border-[#3a2521]">
+        <div class="flex flex-col gap-6">
+            <div class="flex flex-col gap-4">
+                <h2
+                    class="text-[#1b100e] dark:text-[#fcf9f8] tracking-light text-[32px] font-bold leading-tight @[480px]:text-4xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em] max-w-80">
+                    Private Events
+                </h2>
+                <p class="text-[#5a3e39] dark:text-[#d1c1be] text-base font-normal leading-normal max-w-180">
+                    Host your special moments in our elegant banquet hall. Perfect for weddings, anniversaries, and
+                    corporate gatherings where every detail is handled with care.
+                </p>
+            </div>
+            <button
+                class="flex min-w-21 max-w-120 cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base hover:shadow-md transition-all w-fit">
+                <span class="truncate">Request a Quote</span>
+            </button>
+        </div>
+        <div class="grid grid-cols-1 @[480px]:grid-cols-3 gap-6">
+            <div class="flex flex-col gap-3 pb-3 group">
+                <div class="w-full transition-shadow bg-center bg-no-repeat bg-cover rounded-lg shadow-sm aspect-video group-hover:shadow-md"
+                    data-alt="Spacious classic banquet hall with white tablecloths"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAg8oI_zkTZkLLrqe1_7VgOmdaIvkEOA4kNeRnDAEfuCI5UNQ-VmpDixR4C7MEzPECkn5yFTVm56zsyKroZ8hBohKd7tO4GwRhfsR7L_l13ShuSKY0xJk3PAI0mS3EUpVdN-UkUokzegTWggIY1mc551QTZdSzTCkPRcpwcfX7qBoq5pCU-52pbfyesfbmqe6h77lXjJar2vfPy_TKZRNBiyRrP21iB_1wHMSat2svkFuX1blkoXMOlO92brwpbStYlsgXVWFGorGo");'>
+                </div>
+                <div>
+                    <p class="text-[#1b100e] dark:text-[#fcf9f8] text-base font-bold leading-normal">Banquet Hall</p>
+                    <p class="text-[#975a4e] dark:text-[#a0847e] text-sm font-normal leading-normal">Spacious seating
+                        for up to 150 guests with customizable layouts.</p>
+                </div>
+            </div>
+            <div class="flex flex-col gap-3 pb-3 group">
+                <div class="w-full transition-shadow bg-center bg-no-repeat bg-cover rounded-lg shadow-sm aspect-video group-hover:shadow-md"
+                    data-alt="Platter of gourmet hors d'oeuvres"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB_X4vZbyrOAnKK6yCNcrxOHruYwHsyRUDWsWm-j9sr9mIhrugGTsRLPDQ69by6TBZVPq_emDQhWZMzFZzYIAFVuhQS4bo9spwguTb8trZk1ZDzOqJDwmQ7C0gAkbDYTkmpE5uW1jAQJPcBSD_--7NMb5uXHUOGY__7GGohDeDTiNSX8IQeYfUroTZXnbJORgREV6AoF-1XgLOR2rXse8VWavdaj80Hs-NPFai9me-Av7viXnuhJkD1D9Q4ga32Se3svr23YQ2o8CY");'>
+                </div>
+                <div>
+                    <p class="text-[#1b100e] dark:text-[#fcf9f8] text-base font-bold leading-normal">Gourmet Menus</p>
+                    <p class="text-[#975a4e] dark:text-[#a0847e] text-sm font-normal leading-normal">Customizable
+                        5-course traditional meals and wine pairings.</p>
+                </div>
+            </div>
+            <div class="flex flex-col gap-3 pb-3 group">
+                <div class="w-full transition-shadow bg-center bg-no-repeat bg-cover rounded-lg shadow-sm aspect-video group-hover:shadow-md"
+                    data-alt="Professional event coordinator checking table settings"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC3FT8NMrxE1tcoVRlW0dmRn5Y8jT5pAKosbVSPrVa-dl-55EbFHaVpZZ9RlLAuv3Ba2W6KzBsblVwiqeSpcRyGhZCoq1jiATyYHXMCRg_Z268ZFwkN57c1nkFHTnjs3eBYWEhRqrZQJ0LpB2vYyJYSfppochEs_DY58_qDvUd0LZMVXJ7zCHR2NnoP7ha5Hp7Z31-_YKtMzFWw0gwbTCbkjALusyIfWOF-L1zaWQVkra_quej_qrtXRFYjcQ4BMkEBVmIncaPSRTI");'>
+                </div>
+                <div>
+                    <p class="text-[#1b100e] dark:text-[#fcf9f8] text-base font-bold leading-normal">Dedicated Staff</p>
+                    <p class="text-[#975a4e] dark:text-[#a0847e] text-sm font-normal leading-normal">Our experienced
+                        coordinators ensure your event runs flawlessly.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Section: Catering Services -->
+    <div class="flex flex-col gap-10 px-4 py-16 @container border-b border-[#f3e9e7] dark:border-[#3a2521]">
+        <div class="flex flex-col gap-6">
+            <div class="flex flex-col gap-4">
+                <h2
+                    class="text-[#1b100e] dark:text-[#fcf9f8] tracking-light text-[32px] font-bold leading-tight @[480px]:text-4xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em] max-w-[720px]">
+                    Catering Services
+                </h2>
+                <p class="text-[#5a3e39] dark:text-[#d1c1be] text-base font-normal leading-normal max-w-[720px]">
+                    Bring the taste of tradition to your doorstep. We provide full-service catering for off-site events,
+                    office luncheons, and intimate home parties.
+                </p>
+            </div>
+            <button
+                class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-primary/10 text-primary hover:bg-primary/20 text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base transition-all w-fit">
+                <span class="truncate">View Catering Menu</span>
+            </button>
+        </div>
+        <div class="grid grid-cols-1 @[480px]:grid-cols-2 gap-8">
+            <div class="flex flex-col gap-3 pb-3 group">
+                <div class="w-full transition-shadow bg-center bg-no-repeat bg-cover rounded-lg shadow-sm aspect-video group-hover:shadow-md"
+                    data-alt="Outdoor catering setup with buffet warmers"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAafZv9UN-yf2mre0pFg1iYjfHljZCylTf7TH46aYqzM3UjO8L80Gw_8JtONEyDM-UP-H2jdgBo5v24Dcj1k8WiQSYzDbsC0YYRJ_tk7ddO2JvxGt5QzbS4kBjrpY5tga3augKgc9qbeB5ZXSjQ_tHQ9lqKrAwz2V8q_MtgbWTutPVYAkdexhgsr8EPflhD5rI8G-FEFdYXPf1Lz6IRN8nvOzvTu0_NTCduoIibEpaOZ3xuHByyK_N-ELMsLpYmwtha3OEIJ06BZFY");'>
+                </div>
+                <div>
+                    <p class="text-[#1b100e] dark:text-[#fcf9f8] text-base font-bold leading-normal">On-Site Setup</p>
+                    <p class="text-[#975a4e] dark:text-[#a0847e] text-sm font-normal leading-normal">Professional setup,
+                        live carving stations, and attentive waitstaff at your chosen venue.</p>
+                </div>
+            </div>
+            <div class="flex flex-col gap-3 pb-3 group">
+                <div class="w-full transition-shadow bg-center bg-no-repeat bg-cover rounded-lg shadow-sm aspect-video group-hover:shadow-md"
+                    data-alt="Delivery boxes with fresh bread and dishes"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDwuJ6aI7-3mohHz4IBntVK_ZHeezhC_H9Zo8xh_cpew5WLyqpt4pe7qvUTmCx0d8pFDVzOrTPy6Vy0paCD9zM9jA8ELFUonXERi9fCPnTZEa8lHmK9xa9ZjLT-ssVFD_0ZEPsEHD6ojCuWCFSwbzGPGtGxM4iW2Z2Dqxt7Oxy00WloM4g4Io3ReouH7J6pvM6KIC9iM8M3ZGxyCKpBhwoIiSBVKbmHPlj_VO919hJb8ye0bri5Pm7M2is6AzVTlYkeJLOSpYqBsKc");'>
+                </div>
+                <div>
+                    <p class="text-[#1b100e] dark:text-[#fcf9f8] text-base font-bold leading-normal">Delivery &amp;
+                        Pickup</p>
+                    <p class="text-[#975a4e] dark:text-[#a0847e] text-sm font-normal leading-normal">Gourmet
+                        family-style meals delivered fresh and hot, ready for your dinner table.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Section: Culinary Workshops -->
+    <div class="flex flex-col gap-10 px-4 py-16 @container">
+        <div class="flex flex-col gap-6">
+            <div class="flex flex-col gap-4">
+                <h2
+                    class="text-[#1b100e] dark:text-[#fcf9f8] tracking-light text-[32px] font-bold leading-tight @[480px]:text-4xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em] max-w-[720px]">
+                    Culinary Workshops
+                </h2>
+                <p class="text-[#5a3e39] dark:text-[#d1c1be] text-base font-normal leading-normal max-w-[720px]">
+                    Learn the secrets of traditional cooking from our master chefs in an intimate, hands-on environment.
+                    Discover the heart of our heritage kitchen.
+                </p>
+            </div>
+            <button
+                class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base hover:shadow-md transition-all w-fit">
+                <span class="truncate">Book a Class</span>
+            </button>
+        </div>
+        <div class="grid grid-cols-1 @[480px]:grid-cols-2 gap-8">
+            <div class="flex flex-col gap-3 pb-3 group">
+                <div class="w-full transition-shadow bg-center bg-no-repeat bg-cover rounded-lg shadow-sm aspect-video group-hover:shadow-md"
+                    data-alt="Hands dusting flour onto fresh pasta dough"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBkN4pna0QEPDQ-I5nea248AOrqmlKXEJT1QoW_vm_mVRLCqN7uVUjvDClYw_xpNTQLl_VSvCOph48FD1BsnDNy84fITc_HXhtAWZg51wDInv3St1phJ-1gz99tmqFFJO09hLQE60GyblncdfrZBcqEinSkgYcyvmIOI89pa-CabI9RFoo16JqxDp8HcnldI8jdYfsY1rK4QFhuvwj8IiPU59HBtI16hfIXZ7Nfg1ElwMfSwVYrJwCoRfTCfyZgU-e-UjkNX1Mrfe8");'>
+                </div>
+                <div>
+                    <p class="text-[#1b100e] dark:text-[#fcf9f8] text-base font-bold leading-normal">Pasta Making</p>
+                    <p class="text-[#975a4e] dark:text-[#a0847e] text-sm font-normal leading-normal">Master the art of
+                        handmade dough and traditional shapes like tagliatelle and ravioli.</p>
+                </div>
+            </div>
+            <div class="flex flex-col gap-3 pb-3 group">
+                <div class="w-full transition-shadow bg-center bg-no-repeat bg-cover rounded-lg shadow-sm aspect-video group-hover:shadow-md"
+                    data-alt="Fresh tomato sauce simmering in a copper pot"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuADUjvz3Aw9Ed67RYGbngXwmKprAXEGRm8z0QXsmvWZRF3CbBNVd64eOZtTJnoFqUO-OA4RQZGEyRmn79W5QHMH628lvc0wLQr0CVwe0IdjmpsHdi2vS3ngL4ks5-6qPQH_YfUPuIav2VjMuJ8tt6sUJHN8YTPM8c3oVOzx-Qm93RR-8ToGc09IS6bOUz51aXmLz7m1ob7uYhTZmU8fpvkkXJ8TrGoZxyrK9IWTeSqDHU5wX59mlSKljqow9IMvlo1LyX7tl0arBFw");'>
+                </div>
+                <div>
+                    <p class="text-[#1b100e] dark:text-[#fcf9f8] text-base font-bold leading-normal">Traditional Sauces
+                    </p>
+                    <p class="text-[#975a4e] dark:text-[#a0847e] text-sm font-normal leading-normal">Unlock the deep
+                        flavors of heritage recipes using garden-fresh herbs and slow-cook techniques.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer / Services Teaser -->
+    <footer class="grid grid-cols-1 gap-12 layout-content-container md:grid-cols-4 bg-[#fcf9f8] py-4 px-5">
+        <div class="flex flex-col gap-4">
+            <h3 class="text-xl font-bold text-[#cf3617]">La Table du Patrimoine</h3>
+            <p class="text-sm leading-relaxed text-cream/60">
+                Apporter la chaleur de la tradition à votre expérience culinaire moderne.
+                Depuis 1924.
+            </p>
+            <div class="flex gap-4 mt-2">
+                <span
+                    class="material-symbols-outlined cursor-pointer hover:text-[#cf3617] transition-colors">social_leaderboard</span>
+                <span
+                    class="material-symbols-outlined cursor-pointer hover:text-[#cf3617] transition-colors">photo_camera</span>
+                <span
+                    class="material-symbols-outlined cursor-pointer hover:text-[#cf3617] transition-colors">share</span>
+            </div>
+        </div>
+
+        <div>
+            <h4 class="font-bold mb-4 uppercase text-xs tracking-widest text-[#cf3617]/80">
+                Services
+            </h4>
+            <ul class="flex flex-col gap-2 text-sm text-cream/70">
+                <li><a class="hover:text-white" href="#">Dîner privé</a></li>
+                <li><a class="hover:text-white" href="#">Service traiteur pour mariages</a></li>
+                <li><a class="hover:text-white" href="#">Ateliers du patrimoine</a></li>
+                <li><a class="hover:text-white" href="#">Cartes cadeaux</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4 class="font-bold mb-4 uppercase text-xs tracking-widest text-[#cf3617]/80">
+                Nous rendre visite
+            </h4>
+            <p class="text-sm leading-relaxed text-cream/70">
+                123, Allée de la Tradition<br />
+                Quartier historique de la Vieille Ville<br />
+                Tél : (237) 653868787
+            </p>
+        </div>
+
+        <div>
+            <h4 class="font-bold mb-4 uppercase text-xs tracking-widest text-[#cf3617]/80">
+                Horaires
+            </h4>
+            <ul class="flex flex-col gap-2 text-sm text-cream/70">
+                <li class="flex justify-between">
+                    <span>Lun - Jeu</span> <span>17h - 22h</span>
+                </li>
+                <li class="flex justify-between">
+                    <span>Ven - Sam</span> <span>17h - 23h</span>
+                </li>
+                <li class="flex justify-between">
+                    <span>Dimanche</span> <span>10h - 21h</span>
+                </li>
+            </ul>
+        </div>
+    </footer>
+    
+    <script src="index.js"></script>
+</body>
+
+</html>

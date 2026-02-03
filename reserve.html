@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./output.css" />
+    <title>NaJo</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;600;700;900&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+
+<body>
+     <!-- ===== HEADER ===== -->
+    <header class="sticky top-0 z-50 bg-white border-b border-gray-200">
+        <div class="flex items-center justify-between px-6 py-4">
+            <!-- Logo -->
+            <a href="index.html" class="text-3xl font-bold text-[#3d2b1f]">NaJo</a>
+
+            <!-- Desktop Nav -->
+            <nav class="items-center hidden gap-8 md:flex">
+                <a href="Menu.html" class="hover:text-[#cf3617]">Menu</a>
+                <a href="Services.html" class="hover:text-[#cf3617]">Services</a>
+                <a href="Contact.html" class="hover:text-[#cf3617]">Contact</a>
+                <a href="reserve.html">
+                    <button class="bg-[#cf3617] text-white px-5 py-2 rounded-lg hover:bg-[#4a0e0e] transition">
+                        Reserve
+                    </button>
+                </a>
+            </nav>
+
+            <!-- Hamburger -->
+            <button id="menuBtn" class="text-3xl md:hidden">
+                ☰
+            </button>
+        </div>
+    </header>
+    <!-- Overlay -->
+    <div id="overlay" class="fixed inset-0 z-40 hidden bg-black/50 backdrop-blur-sm">
+    </div>
+
+    <!-- Mobile Menu -->
+    <nav id="mobileMenu"
+        class="fixed top-0 left-0 z-50 flex flex-col items-center justify-center w-full h-full gap-8 text-xl font-semibold text-white transition-transform duration-300 -translate-x-full bg-[#3d2b1f]">
+
+        <button id="closeBtn" class="absolute text-3xl top-6 right-6">✕</button>
+
+        <a href="Menu.html" class="hover:text-[#cf3617]">Menu</a>
+        <a href="Services.html" class="hover:text-[#cf3617]">Services</a>
+        <a href="Contact.html" class="hover:text-[#cf3617]">Contact</a>
+        <a href="reserve.html">
+            <button class="px-6 py-3 mt-4 text-white rounded-lg bg-[#cf3617] hover:bg-[#4a0e0e]">
+                Reserve
+            </button>
+        </a>
+    </nav>
+
+    <main class="flex justify-center flex-1 px-4 py-10">
+        <div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+            <div class="flex flex-col gap-3 p-4 mb-6">
+                <div class="rounded-full bg-[#e7d4d0] dark:bg-[#3d2a26] overflow-hidden">
+                    <div class="h-2 rounded-full bg-primary" style="width: 33%;"></div>
+                </div>
+                <p class="text-[#975a4e] dark:text-[#b08b83] text-sm font-normal leading-normal">Select your preferred
+                    date, time and seating</p>
+            </div>
+            <div class="flex flex-wrap justify-between gap-3 p-4 border-b border-[#e7d4d0] dark:border-[#3d2a26] mb-8">
+                <div class="flex flex-col gap-3 min-w-72">
+                    <h1
+                        class="text-[#1b100e] dark:text-[#fcf9f8] text-4xl font-black leading-tight tracking-[-0.033em]">
+                        Book Your Table</h1>
+                    <p class="text-[#975a4e] dark:text-[#b08b83] text-base font-normal leading-normal">Experience the
+                        authentic taste of tradition. Secure your spot now.</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 gap-12 lg:grid-cols-2">
+                <div class="flex flex-col gap-6">
+                    <h3
+                        class="text-[#1b100e] dark:text-[#fcf9f8] text-xl font-bold leading-tight tracking-[-0.015em] px-4">
+                        1. Select Date</h3>
+                    <div
+                        class="bg-white dark:bg-[#2a1d1a] rounded-xl shadow-sm border border-[#e7d4d0] dark:border-[#3d2a26] p-4">
+                        <div class="flex items-center justify-between p-1 mb-4">
+                            <button class="p-2 transition-colors rounded-full hover:bg-primary/10 text-primary">
+                                <span class="material-symbols-outlined">chevron_left</span>
+                            </button>
+                            <p
+                                class="text-[#1b100e] dark:text-[#fcf9f8] text-lg font-bold leading-tight flex-1 text-center">
+                                October 2023</p>
+                            <button class="p-2 transition-colors rounded-full hover:bg-primary/10 text-primary">
+                                <span class="material-symbols-outlined">chevron_right</span>
+                            </button>
+                        </div>
+                        <div class="grid grid-cols-7 text-center">
+                            <p
+                                class="text-[#975a4e] dark:text-[#b08b83] text-[13px] font-bold h-10 flex items-center justify-center">
+                                S</p>
+                            <p
+                                class="text-[#975a4e] dark:text-[#b08b83] text-[13px] font-bold h-10 flex items-center justify-center">
+                                M</p>
+                            <p
+                                class="text-[#975a4e] dark:text-[#b08b83] text-[13px] font-bold h-10 flex items-center justify-center">
+                                T</p>
+                            <p
+                                class="text-[#975a4e] dark:text-[#b08b83] text-[13px] font-bold h-10 flex items-center justify-center">
+                                W</p>
+                            <p
+                                class="text-[#975a4e] dark:text-[#b08b83] text-[13px] font-bold h-10 flex items-center justify-center">
+                                T</p>
+                            <p
+                                class="text-[#975a4e] dark:text-[#b08b83] text-[13px] font-bold h-10 flex items-center justify-center">
+                                F</p>
+                            <p
+                                class="text-[#975a4e] dark:text-[#b08b83] text-[13px] font-bold h-10 flex items-center justify-center">
+                                S</p>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] col-start-4 text-sm font-medium hover:bg-primary/5 rounded-lg">1</button>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] text-sm font-medium hover:bg-primary/5 rounded-lg">2</button>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] text-sm font-medium hover:bg-primary/5 rounded-lg">3</button>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] text-sm font-medium hover:bg-primary/5 rounded-lg">4</button>
+                            <button class="w-full h-10 text-sm font-medium text-white">
+                                <div class="flex items-center justify-center rounded-lg size-full bg-primary">5</div>
+                            </button>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] text-sm font-medium hover:bg-primary/5 rounded-lg">6</button>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] text-sm font-medium hover:bg-primary/5 rounded-lg">7</button>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] text-sm font-medium hover:bg-primary/5 rounded-lg">8</button>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] text-sm font-medium hover:bg-primary/5 rounded-lg">9</button>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] text-sm font-medium hover:bg-primary/5 rounded-lg">10</button>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] text-sm font-medium hover:bg-primary/5 rounded-lg">11</button>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] text-sm font-medium hover:bg-primary/5 rounded-lg">12</button>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] text-sm font-medium hover:bg-primary/5 rounded-lg">13</button>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] text-sm font-medium hover:bg-primary/5 rounded-lg">14</button>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] text-sm font-medium hover:bg-primary/5 rounded-lg">15</button>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] text-sm font-medium hover:bg-primary/5 rounded-lg">16</button>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] text-sm font-medium hover:bg-primary/5 rounded-lg">17</button>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] text-sm font-medium hover:bg-primary/5 rounded-lg">18</button>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] text-sm font-medium hover:bg-primary/5 rounded-lg">19</button>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] text-sm font-medium hover:bg-primary/5 rounded-lg">20</button>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] text-sm font-medium hover:bg-primary/5 rounded-lg">21</button>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] text-sm font-medium hover:bg-primary/5 rounded-lg">22</button>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] text-sm font-medium hover:bg-primary/5 rounded-lg">23</button>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] text-sm font-medium hover:bg-primary/5 rounded-lg">24</button>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] text-sm font-medium hover:bg-primary/5 rounded-lg">25</button>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] text-sm font-medium hover:bg-primary/5 rounded-lg">26</button>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] text-sm font-medium hover:bg-primary/5 rounded-lg">27</button>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] text-sm font-medium hover:bg-primary/5 rounded-lg">28</button>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] text-sm font-medium hover:bg-primary/5 rounded-lg">29</button>
+                            <button
+                                class="h-10 w-full text-[#1b100e] dark:text-[#fcf9f8] text-sm font-medium hover:bg-primary/5 rounded-lg">30</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-6">
+                    <div>
+                        <h3
+                            class="text-[#1b100e] dark:text-[#fcf9f8] text-xl font-bold leading-tight tracking-[-0.015em] px-4 mb-4">
+                            2. Select Time &amp; Guests</h3>
+                        <div class="flex flex-col gap-4 px-4">
+                            <label class="block">
+                                <span class="text-sm font-medium text-[#1b100e] dark:text-[#fcf9f8] mb-2 block">Number
+                                    of Guests</span>
+                                <select
+                                    class="w-full bg-white dark:bg-[#2a1d1a] border border-[#e7d4d0] dark:border-[#3d2a26] rounded-lg p-3 text-sm focus:ring-primary focus:border-primary">
+                                    <option>2 People</option>
+                                    <option>4 People</option>
+                                    <option>6 People</option>
+                                    <option>8+ People (Group booking)</option>
+                                </select>
+                            </label>
+                            <div class="mt-2">
+                                <span
+                                    class="text-sm font-medium text-[#1b100e] dark:text-[#fcf9f8] mb-3 block">Available
+                                    Time Slots</span>
+                                <div class="grid grid-cols-3 gap-2">
+                                    <button
+                                        class="py-2 border border-[#e7d4d0] dark:border-[#3d2a26] rounded-lg text-sm font-medium hover:bg-primary/10 transition-colors">18:00</button>
+                                    <button
+                                        class="py-2 border border-[#e7d4d0] dark:border-[#3d2a26] rounded-lg text-sm font-medium hover:bg-primary/10 transition-colors">18:30</button>
+                                    <button
+                                        class="py-2 text-sm font-medium text-white border rounded-lg bg-primary border-primary">19:00</button>
+                                    <button
+                                        class="py-2 border border-[#e7d4d0] dark:border-[#3d2a26] rounded-lg text-sm font-medium hover:bg-primary/10 transition-colors">19:30</button>
+                                    <button
+                                        class="py-2 border border-[#e7d4d0] dark:border-[#3d2a26] rounded-lg text-sm font-medium hover:bg-primary/10 transition-colors">20:00</button>
+                                    <button
+                                        class="py-2 border border-[#e7d4d0] dark:border-[#3d2a26] rounded-lg text-sm font-medium hover:bg-primary/10 transition-colors">20:30</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3
+                            class="text-[#1b100e] dark:text-[#fcf9f8] text-xl font-bold leading-tight tracking-[-0.015em] px-4 mb-4">
+                            3. Preferences</h3>
+                        <div class="flex flex-col gap-4 px-4">
+                            <label class="block">
+                                <span class="text-sm font-medium text-[#1b100e] dark:text-[#fcf9f8] mb-2 block">Seating
+                                    Preference</span>
+                                <div class="flex flex-wrap gap-2">
+                                    <label class="cursor-pointer">
+                                        <input checked="" class="hidden peer" name="seating" type="radio" />
+                                        <div
+                                            class="px-4 py-2 border border-[#e7d4d0] dark:border-[#3d2a26] rounded-full text-sm font-medium peer-checked:bg-primary/10 peer-checked:border-primary peer-checked:text-primary transition-all">
+                                            No Preference</div>
+                                    </label>
+                                    <label class="cursor-pointer">
+                                        <input class="hidden peer" name="seating" type="radio" />
+                                        <div
+                                            class="px-4 py-2 border border-[#e7d4d0] dark:border-[#3d2a26] rounded-full text-sm font-medium peer-checked:bg-primary/10 peer-checked:border-primary peer-checked:text-primary transition-all">
+                                            By the Fireplace</div>
+                                    </label>
+                                    <label class="cursor-pointer">
+                                        <input class="hidden peer" name="seating" type="radio" />
+                                        <div
+                                            class="px-4 py-2 border border-[#e7d4d0] dark:border-[#3d2a26] rounded-full text-sm font-medium peer-checked:bg-primary/10 peer-checked:border-primary peer-checked:text-primary transition-all">
+                                            Window Seat</div>
+                                    </label>
+                                    <label class="cursor-pointer">
+                                        <input class="hidden peer" name="seating" type="radio" />
+                                        <div
+                                            class="px-4 py-2 border border-[#e7d4d0] dark:border-[#3d2a26] rounded-full text-sm font-medium peer-checked:bg-primary/10 peer-checked:border-primary peer-checked:text-primary transition-all">
+                                            Outdoor Patio</div>
+                                    </label>
+                                </div>
+                            </label>
+                            <label class="block">
+                                <span class="text-sm font-medium text-[#1b100e] dark:text-[#fcf9f8] mb-2 block">Special
+                                    Occasion (Optional)</span>
+                                <textarea
+                                    class="w-full bg-white dark:bg-[#2a1d1a] border border-[#e7d4d0] dark:border-[#3d2a26] rounded-lg p-3 text-sm focus:ring-primary focus:border-primary"
+                                    placeholder="Birthday, anniversary, or dietary requirements..." rows="2"></textarea>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="mt-12 p-4 flex flex-col md:flex-row items-center justify-between border-t border-[#e7d4d0] dark:border-[#3d2a26] pt-8 gap-4">
+                <div class="flex items-center gap-3">
+                    <span class="text-2xl material-symbols-outlined text-primary">info</span>
+                    <p class="text-sm text-[#975a4e] dark:text-[#b08b83]">You can modify or cancel your reservation up
+                        to 24 hours before your booking time.</p>
+                </div>
+                <button
+                    class="flex min-w-[200px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 px-8 bg-primary text-white text-lg font-bold leading-normal tracking-[0.015em] hover:scale-[1.02] active:scale-[0.98] transition-all shadow-lg shadow-primary/20">
+                    <span class="truncate">Confirm Booking</span>
+                </button>
+            </div>
+        </div>
+    </main>
+    <!-- Footer / Services Teaser -->
+    <footer class="grid grid-cols-1 gap-12 layout-content-container md:grid-cols-4 bg-[#fcf9f8] py-4 px-5">
+        <div class="flex flex-col gap-4">
+            <h3 class="text-xl font-bold text-[#cf3617]">La Table du Patrimoine</h3>
+            <p class="text-sm leading-relaxed text-cream/60">
+                Apporter la chaleur de la tradition à votre expérience culinaire moderne.
+                Depuis 1924.
+            </p>
+            <div class="flex gap-4 mt-2">
+                <span
+                    class="material-symbols-outlined cursor-pointer hover:text-[#cf3617] transition-colors">social_leaderboard</span>
+                <span
+                    class="material-symbols-outlined cursor-pointer hover:text-[#cf3617] transition-colors">photo_camera</span>
+                <span
+                    class="material-symbols-outlined cursor-pointer hover:text-[#cf3617] transition-colors">share</span>
+            </div>
+        </div>
+
+        <div>
+            <h4 class="font-bold mb-4 uppercase text-xs tracking-widest text-[#cf3617]/80">
+                Services
+            </h4>
+            <ul class="flex flex-col gap-2 text-sm text-cream/70">
+                <li><a class="hover:text-white" href="#">Dîner privé</a></li>
+                <li><a class="hover:text-white" href="#">Service traiteur pour mariages</a></li>
+                <li><a class="hover:text-white" href="#">Ateliers du patrimoine</a></li>
+                <li><a class="hover:text-white" href="#">Cartes cadeaux</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4 class="font-bold mb-4 uppercase text-xs tracking-widest text-[#cf3617]/80">
+                Nous rendre visite
+            </h4>
+            <p class="text-sm leading-relaxed text-cream/70">
+                123, Allée de la Tradition<br />
+                Quartier historique de la Vieille Ville<br />
+                Tél : (237) 653868787
+            </p>
+        </div>
+
+        <div>
+            <h4 class="font-bold mb-4 uppercase text-xs tracking-widest text-[#cf3617]/80">
+                Horaires
+            </h4>
+            <ul class="flex flex-col gap-2 text-sm text-cream/70">
+                <li class="flex justify-between">
+                    <span>Lun - Jeu</span> <span>17h - 22h</span>
+                </li>
+                <li class="flex justify-between">
+                    <span>Ven - Sam</span> <span>17h - 23h</span>
+                </li>
+                <li class="flex justify-between">
+                    <span>Dimanche</span> <span>10h - 21h</span>
+                </li>
+            </ul>
+        </div>
+    </footer>
+    <script src="index.js"></script>
+</body>
+
+</html>

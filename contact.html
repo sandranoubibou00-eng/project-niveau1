@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;600;700;900&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+
+<body>
+    <!-- ===== HEADER ===== -->
+    <header class="sticky top-0 z-50 bg-white border-b border-gray-200">
+        <div class="flex items-center justify-between px-6 py-4">
+            <!-- Logo -->
+            <a href="index.html" class="text-3xl font-bold text-[#3d2b1f]">NaJo</a>
+
+            <!-- Desktop Nav -->
+            <nav class="items-center hidden gap-8 md:flex">
+                <a href="Menu.html" class="hover:text-[#cf3617]">Menu</a>
+                <a href="Services.html" class="hover:text-[#cf3617]">Services</a>
+                <a href="Contact.html" class="hover:text-[#cf3617]">Contact</a>
+                <a href="reserve.html">
+                    <button class="bg-[#cf3617] text-white px-5 py-2 rounded-lg hover:bg-[#4a0e0e] transition">
+                        Reserve
+                    </button>
+                </a>
+            </nav>
+
+            <!-- Hamburger -->
+            <button id="menuBtn" class="text-3xl md:hidden">
+                ☰
+            </button>
+        </div>
+    </header>
+    <!-- Overlay -->
+    <div id="overlay" class="fixed inset-0 z-40 hidden bg-black/50 backdrop-blur-sm">
+    </div>
+
+    <!-- Mobile Menu -->
+    <nav id="mobileMenu"
+        class="fixed top-0 left-0 z-50 flex flex-col items-center justify-center w-full h-full gap-8 text-xl font-semibold text-white transition-transform duration-300 -translate-x-full bg-[#3d2b1f]">
+
+        <button id="closeBtn" class="absolute text-3xl top-6 right-6">✕</button>
+
+        <a href="Menu.html" class="hover:text-[#cf3617]">Menu</a>
+        <a href="Services.html" class="hover:text-[#cf3617]">Services</a>
+        <a href="Contact.html" class="hover:text-[#cf3617]">Contact</a>
+        <a href="reserve.html">
+            <button class="px-6 py-3 mt-4 text-white rounded-lg bg-[#cf3617] hover:bg-[#4a0e0e]">
+                Reserve
+            </button>
+        </a>
+    </nav>
+
+    <div class="p-5 font-bold">
+        <h1 class="font-bold text-7xl">Contact & Location</h1>
+        <p class="text-2xl text-amber-900">Tradition flavors moderm atmosphere. we'd love to hear from you visit us or
+            get in touch for reservations and events</p>
+    </div>
+    <!-- Map Section -->
+    <div class="w-full mb-12">
+        <div class="w-full bg-center bg-no-repeat bg-cover border-4 border-white shadow-xl h-96 rounded-xl"
+            style="background-image: url('/map.png');">
+        </div>
+
+
+    </div>
+    <div class="grid grid-cols-1 gap-12 lg:grid-cols-2">
+        <!-- Left Column: Form & Info -->
+        <div class="flex flex-col gap-8">
+            <section class="p-8 bg-white border dark:bg-background-dark/50 rounded-xl border-accent-brown/10">
+                <h2
+                    class="text-text-main dark:text-white text-2xl font-bold leading-tight tracking-[-0.015em] mb-6 font-display">
+                    Send us a Message</h2>
+                <form class="flex flex-col gap-5">
+                    <div class="flex flex-wrap gap-4">
+                        <label class="flex flex-col flex-1 min-w-50">
+                            <p class="pb-2 text-sm font-medium text-text-main dark:text-background-light">First Name</p>
+                            <input
+                                class="h-12 px-4 rounded-lg border-accent-brown/20 bg-background-light dark:bg-background-dark/80 text-text-main dark:text-white focus:ring-primary focus:border-primary"
+                                placeholder="John" type="text" />
+                        </label>
+                        <label class="flex flex-col flex-1 min-w-50">
+                            <p class="pb-2 text-sm font-medium text-text-main dark:text-background-light">Last Name</p>
+                            <input
+                                class="h-12 px-4 rounded-lg border-accent-brown/20 bg-background-light dark:bg-background-dark/80 text-text-main dark:text-white focus:ring-primary focus:border-primary"
+                                placeholder="Doe" type="text" />
+                        </label>
+                    </div>
+                    <label class="flex flex-col">
+                        <p class="pb-2 text-sm font-medium text-text-main dark:text-background-light">Email Address</p>
+                        <input
+                            class="h-12 px-4 rounded-lg border-accent-brown/20 bg-background-light dark:bg-background-dark/80 text-text-main dark:text-white focus:ring-primary focus:border-primary"
+                            placeholder="john@example.com" type="email" />
+                    </label>
+                    <label class="flex flex-col">
+                        <p class="pb-2 text-sm font-medium text-text-main dark:text-background-light">Message</p>
+                        <textarea
+                            class="p-4 rounded-lg border-accent-brown/20 bg-background-light dark:bg-background-dark/80 text-text-main dark:text-white focus:ring-primary focus:border-primary"
+                            placeholder="How can we help you?" rows="4"></textarea>
+                    </label>
+                    <button
+                        class="px-6 py-3 mt-2 font-bold text-white transition-colors rounded-lg bg-primary hover:bg-primary/90"
+                        type="submit">Send Message</button>
+                </form>
+            </section>
+            <section class="flex flex-col gap-6 px-4">
+                <div class="flex items-center gap-4">
+                    <div class="p-3 rounded-full bg-primary/10 text-[#cf3617]">
+                        <span class="material-symbols-outlined">call</span>
+                    </div>
+                    <div>
+                        <p class="text-xs font-bold tracking-widest uppercase text-accent-brown">Call Us</p>
+                        <p class="text-lg font-semibold dark:text-white">+1 (555) 123-4567</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="p-3 rounded-full bg-primary/10 text-[#cf3617]">
+                        <span class="material-symbols-outlined">mail</span>
+                    </div>
+                    <div>
+                        <p class="text-xs font-bold tracking-widest uppercase text-accent-brown">Email Us</p>
+                        <p class="text-lg font-semibold dark:text-white">hello@rusticgrill.com</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="p-3 rounded-full bg-primary/10 text-[#cf3617]">
+                        <span class="material-symbols-outlined">location_on</span>
+                    </div>
+                    <div>
+                        <p class="text-xs font-bold tracking-widest uppercase text-accent-brown">Find Us</p>
+                        <p class="text-lg font-semibold dark:text-white">123 Fire Pit Road, Austin, TX 78701</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <!-- Right Column: Opening Hours -->
+        <div class="flex flex-col gap-8">
+            <section class="relative p-8 overflow-hidden text-white shadow-2xl bg-background-dark rounded-xl">
+                <!-- Decorative background texture -->
+                <div
+                    class="absolute inset-0 opacity-5 pointer-events-none bg-[url('https://www.transparenttextures.com/patterns/dark-wood.png')]">
+                </div>
+                <div class="relative z-10">
+                    <h2 class="pb-4 mb-8 text-3xl font-black border-b border-primary/30 font-display">Opening Hours</h2>
+                    <div class="flex flex-col gap-4">
+                        <div class="flex items-center justify-between py-2 border-b border-white/10">
+                            <span class="text-lg font-medium">Monday</span>
+                            <span class="font-bold text-[#cf3617]">11:00 AM - 10:00 PM</span>
+                        </div>
+                        <div class="flex items-center justify-between py-2 border-b border-white/10">
+                            <span class="text-lg font-medium">Tuesday</span>
+                            <span class="font-bold text-[#cf3617]">11:00 AM - 10:00 PM</span>
+                        </div>
+                        <div class="flex items-center justify-between py-2 border-b border-white/10">
+                            <span class="text-lg font-medium">Wednesday</span>
+                            <span class="font-bold text-[#cf3617]">11:00 AM - 10:00 PM</span>
+                        </div>
+                        <div class="flex items-center justify-between py-2 border-b border-white/10">
+                            <span class="text-lg font-medium">Thursday</span>
+                            <span class="font-bold text-[#cf3617]">11:00 AM - 11:00 PM</span>
+                        </div>
+                        <div class="flex items-center justify-between py-2 border-b border-white/10">
+                            <span class="text-lg font-medium">Friday</span>
+                            <span class="font-bold text-[#cf3617]">11:00 AM - 12:00 AM</span>
+                        </div>
+                        <div class="flex items-center justify-between py-2 border-b border-white/10">
+                            <span class="text-lg font-medium">Saturday</span>
+                            <span class="font-bold text-[#cf3617]">10:00 AM - 12:00 AM</span>
+                        </div>
+                        <div class="flex items-center justify-between py-2">
+                            <span class="text-lg font-medium">Sunday</span>
+                            <span class="font-bold text-[#cf3617]">10:00 AM - 9:00 PM</span>
+                        </div>
+                    </div>
+                    <div class="p-4 mt-8 text-center border rounded-lg bg-primary/20 border-primary/30">
+                        <p class="text-sm italic">Brunch is served every Saturday &amp; Sunday until 2:00 PM</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+     <!-- Footer / Services Teaser -->
+        <footer class="grid grid-cols-1 gap-12 layout-content-container md:grid-cols-4 bg-[#fcf9f8] py-4 px-5">
+            <div class="flex flex-col gap-4">
+                <h3 class="text-xl font-bold text-[#cf3617]">La Table du Patrimoine</h3>
+                <p class="text-sm leading-relaxed text-cream/60">
+                    Apporter la chaleur de la tradition à votre expérience culinaire moderne.
+                    Depuis 1924.
+                </p>
+                <div class="flex gap-4 mt-2">
+                    <span
+                        class="material-symbols-outlined cursor-pointer hover:text-[#cf3617] transition-colors">social_leaderboard</span>
+                    <span
+                        class="material-symbols-outlined cursor-pointer hover:text-[#cf3617] transition-colors">photo_camera</span>
+                    <span
+                        class="material-symbols-outlined cursor-pointer hover:text-[#cf3617] transition-colors">share</span>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="font-bold mb-4 uppercase text-xs tracking-widest text-[#cf3617]/80">
+                    Services
+                </h4>
+                <ul class="flex flex-col gap-2 text-sm text-cream/70">
+                    <li><a class="hover:text-white" href="#">Dîner privé</a></li>
+                    <li><a class="hover:text-white" href="#">Service traiteur pour mariages</a></li>
+                    <li><a class="hover:text-white" href="#">Ateliers du patrimoine</a></li>
+                    <li><a class="hover:text-white" href="#">Cartes cadeaux</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="font-bold mb-4 uppercase text-xs tracking-widest text-[#cf3617]/80">
+                    Nous rendre visite
+                </h4>
+                <p class="text-sm leading-relaxed text-cream/70">
+                    123, Allée de la Tradition<br />
+                    Quartier historique de la Vieille Ville<br />
+                    Tél : (237) 653868787
+                </p>
+            </div>
+
+            <div>
+                <h4 class="font-bold mb-4 uppercase text-xs tracking-widest text-[#cf3617]/80">
+                    Horaires
+                </h4>
+                <ul class="flex flex-col gap-2 text-sm text-cream/70">
+                    <li class="flex justify-between">
+                        <span>Lun - Jeu</span> <span>17h - 22h</span>
+                    </li>
+                    <li class="flex justify-between">
+                        <span>Ven - Sam</span> <span>17h - 23h</span>
+                    </li>
+                    <li class="flex justify-between">
+                        <span>Dimanche</span> <span>10h - 21h</span>
+                    </li>
+                </ul>
+            </div>
+        </footer>
+
+        <script src="index.js"></script>
+</body>
+
+</html>

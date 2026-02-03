@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./output.css" />
+    <title>NaJo</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;600;700;900&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+
+<body>
+    <!-- ===== HEADER ===== -->
+    <header class="sticky top-0 z-50 bg-white border-b border-gray-200">
+        <div class="flex items-center justify-between px-6 py-4">
+            <!-- Logo -->
+            <a href="index.html" class="text-3xl font-bold text-[#3d2b1f]">NaJo</a>
+
+            <!-- Desktop Nav -->
+            <nav class="items-center hidden gap-8 md:flex">
+                <a href="Menu.html" class="hover:text-[#cf3617]">Menu</a>
+                <a href="Services.html" class="hover:text-[#cf3617]">Services</a>
+                <a href="Contact.html" class="hover:text-[#cf3617]">Contact</a>
+                <a href="reserve.html">
+                    <button class="bg-[#cf3617] text-white px-5 py-2 rounded-lg hover:bg-[#4a0e0e] transition">
+                        Reserve
+                    </button>
+                </a>
+            </nav>
+
+            <!-- Hamburger -->
+            <button id="menuBtn" class="text-3xl md:hidden">
+                ☰
+            </button>
+        </div>
+    </header>
+    <!-- Overlay -->
+    <div id="overlay" class="fixed inset-0 z-40 hidden bg-black/50 backdrop-blur-sm">
+    </div>
+
+    <!-- Mobile Menu -->
+    <nav id="mobileMenu"
+        class="fixed top-0 left-0 z-50 flex flex-col items-center justify-center w-full h-full gap-8 text-xl font-semibold text-white transition-transform duration-300 -translate-x-full bg-[#3d2b1f]">
+
+        <button id="closeBtn" class="absolute text-3xl top-6 right-6">✕</button>
+
+        <a href="Menu.html" class="hover:text-[#cf3617]">Menu</a>
+        <a href="Services.html" class="hover:text-[#cf3617]">Services</a>
+        <a href="Contact.html" class="hover:text-[#cf3617]">Contact</a>
+        <a href="reserve.html">
+            <button class="px-6 py-3 mt-4 text-white rounded-lg bg-[#cf3617] hover:bg-[#4a0e0e]">
+                Reserve
+            </button>
+        </a>
+    </nav>
+
+
+    <div>
+
+        <!-- Hero Section -->
+        <div class="px-4 py-5 md:px-20 lg:px-40">
+            <div class="flex flex-col flex-1 layout-content-container">
+                <div class="@container">
+                    <div class="flex min-h-140 flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 @[480px]:rounded-xl items-center justify-center p-8 text-center"
+                        data-alt="Rustic dining room with stone fireplace and wooden tables"
+                        style='background-image: linear-gradient(rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.7) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuCTHxoX_fjWBTGZx2-ActLWulo_DUkcgQv1_ne-IcrE4reNHtJLWxOLEVf9smtDTWB-1DFa2FfJGaPJzUbhkJG06IR6UgZdP4p3nCcK2PJBq7AR3Ux752Qv49hO84FsyVdghqRBXmpgnArvQA6Ts2VW0vmiL5RDe8z8Rv1Hz0XmWmApg0z40xek3UUjqddnnTHGiSGqnhwcF1MXW_NLTPEtxPjluTLE6_GMeqCNSPYQcueqp1k3FMyr0m_uMo-tD9TE8q5z3H54gnM");'>
+                        <div class="flex flex-col max-w-3xl gap-4">
+                            <h1
+                                class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-6xl">
+                                Experience the Timeless Flavor of Tradition
+                            </h1>
+                            <h2 class="text-white/90 text-base font-normal leading-relaxed @[480px]:text-xl italic">
+                                Welcome to The Heritage Table, where every dish tells a story of our culinary
+                                roots.
+                            </h2>
+                        </div>
+                        <div class="flex gap-4">
+                            <button
+                                class="flex min-w-35 cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-white text-base font-bold tracking-[0.015em] hover:scale-105 transition-transform">
+                                <span class="truncate">Explore Menu</span>
+                            </button>
+                            <button
+                                class="flex min-w-35 cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-white/10 backdrop-blur-md border border-white/20 text-white text-base font-bold tracking-[0.015em] hover:bg-white/20 transition-all">
+                                <span class="truncate">Our Story</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Feature Section: Our Story -->
+    <div class="px-4 py-10 md:px-20 lg:px-40 bg-cream dark:bg-background-dark/50">
+        <div class="flex flex-col flex-1 layout-content-container">
+            <div class="flex flex-col gap-10 px-4 py-10 @container">
+                <div class="grid items-center gap-12 md:grid-cols-2">
+                    <div class="flex flex-col gap-6">
+                        <h1
+                            class="text-burgundy dark:text-primary tracking-light text-[32px] font-bold leading-tight @[480px]:text-5xl @[480px]:font-black">
+                            Our Story
+                        </h1>
+                        <div class="w-20 h-1 rounded-full bg-primary"></div>
+                        <p class="text-lg font-normal leading-relaxed text-wood dark:text-cream/80">
+                            Since 1924, we have been dedicated to preserving traditional
+                            recipes passed down through generations. Our kitchen honors the
+                            techniques of the past, using fire, stone, and iron to bring out
+                            the authentic flavors of our heritage.
+                        </p>
+                        <p class="text-lg font-normal leading-relaxed text-wood dark:text-cream/80">
+                            Every ingredient is sourced from local farmers who share our
+                            commitment to quality and sustainability, ensuring that the
+                            legacy of our land is present in every bite.
+                        </p>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="flex flex-col gap-3">
+                            <div class="w-full bg-center bg-no-repeat bg-cover shadow-lg aspect-4/5 rounded-xl"
+                                data-alt="Traditional wood fired oven with bread" style="
+                    background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuBfbM8so-x9giSgNwe_7JIovHI3cz_qWFehFQUMmYLQpsVvokO-ib1nlvPi3e5oBty2oWRl7rq-Zx9N1DRcGPhemyed4dd5h0X_qS_xozttwLaKtrLgVWjz9_hb7I9ZYeLe-zCDT2eDvcVOfvQR7c3BAP20ePYXigeLe2X-6vxRcL4tluLR4zqufzNnMFwE79KppTqYgtLMiO3f3iqkA5_-v7svk9deok8FdFDZSjU_DXq8WNT2T4GHcwrg-RdCi945-dKzKpCejMU&quot;);
+                  "></div>
+                        </div>
+                        <div class="flex flex-col gap-3 mt-8">
+                            <div class="w-full bg-center bg-no-repeat bg-cover shadow-lg aspect-4/5 rounded-xl"
+                                data-alt="Vintage kitchen tools and herbs" style="
+                    background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuD-9kymWZwhrVAsVcsW2oaaaaQiPWcw8w7dp_jT660EVteuwPwMetjfSW1bIdcrhCsaw7oI6g5u-uGGOp0uRGYvDPbkBb9vNgcyrLJy-AlBKc2bMNjTInx4XRKrDdqbeI3H7P0WoEldJbXYPME2bacbSGNtlxAMMHmjBYQWFHlaNifEBs4_ROTnshSh_nKw6LB4_y8ScjdlxirZtiza8cxgXiHjFjPis6FNEPoDbKbK0bI5jP1SQPC2y5Ao2kUMa3Y_XkN879jiUPI&quot;);
+                  "></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Section Header: Chef's Specials -->
+    <div class="px-4 pt-16 md:px-20 lg:px-40">
+        <div class="flex flex-col flex-1 pt-10 border-t layout-content-container border-primary/10">
+            <div class="flex items-end justify-between px-4">
+                <div>
+                    <h2 class="text-burgundy dark:text-primary text-3xl font-bold leading-tight tracking-[-0.015em]">
+                        Chef's Specials
+                    </h2>
+                    <p class="mt-1 text-wood/60 dark:text-cream/60">
+                        Hand-picked seasonal favorites from our head chef
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Carousel -->
+    <div class="px-4 pb-20 md:px-20 lg:px-40">
+        <div class="flex flex-col flex-1 layout-content-container">
+            <div
+                class="flex overflow-y-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+                <div class="flex items-stretch gap-6 p-4">
+                    <!-- Item 1 -->
+                    <div class="flex flex-col flex-1 h-full gap-4 cursor-pointer rounded-xl min-w-80 group">
+                        <div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-xl flex flex-col overflow-hidden"
+                            data-alt="Slow roasted lamb shank with rosemary" style="
+                  background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuC7Als9BKr7KckziV1nY2Z3NN9P0omPxGQ8V5jZbXiJUplBwJBzySZUD-jd28wrnZwO9fONIZRhyxsbgshqv_Z2FtinkpP3wkTRv7Lk1rRnoYRQfKvZtQ1MwdNIdqh1QquTW4TEMlVrd-3nyyjBJfaQ2kUiop51roq3DnZDnqfHcP1t9PmYosJIRGxu_yTiDIVARlncXA3n3wQotzLdlts2ad_xiEZgYC5w5M3MmwpjX3b2ob-8DetddETJ67ZUhSw4yl4s5dzwueE&quot;);
+                ">
+                            <div
+                                class="p-4 mt-auto transition-transform duration-300 translate-y-full bg-gradient-to-t from-black/80 to-transparent group-hover:translate-y-0">
+                                <span
+                                    class="px-2 py-1 text-xs font-bold tracking-widest text-white uppercase rounded bg-primary">House
+                                    Favorite</span>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-lg font-bold leading-normal text-burgundy dark:text-cream">
+                                Roasted Lamb Shank
+                            </p>
+                            <p class="text-sm font-normal leading-normal text-wood/70 dark:text-cream/70">
+                                Braised for 12 hours with rosemary, red wine, and root
+                                vegetables.
+                            </p>
+                            <p class="mt-2 font-bold text-primary">$34.00</p>
+                        </div>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="flex flex-col flex-1 h-full gap-4 cursor-pointer rounded-xl min-w-80 group">
+                        <div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-xl flex flex-col overflow-hidden"
+                            data-alt="Handmade herb infused pasta dish" style="
+                  background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuDXfdUeIR-3IwGGi8T08qjoJvqd0uaHqG3V0QNMpAbA7CEExLKagSEb65KZ-29_w3IYzsqgtjSlgYStcq7b5tsp8PADUyk4o5U6xEGU-7jfZjiAafMqo-E_zD4vjb9qEi5zy3WV5SvSFkLoBh-1frxwMgP6JA8Ato3dtxQp1xL2hsjd5aaYqk-VICp-Fo_XZwzF0oBxix2Z0w4wNi7aKTP7CgdN0vaqVzRXx4-pnONX7QQ54yzaPWepUqvysxXkrcruM4N007RG40g&quot;);
+                "></div>
+                        <div>
+                            <p class="text-lg font-bold leading-normal text-burgundy dark:text-cream">
+                                Herb Infused Pappardelle
+                            </p>
+                            <p class="text-sm font-normal leading-normal text-wood/70 dark:text-cream/70">
+                                Freshly made pasta with garden herbs, wild mushrooms, and
+                                truffle oil.
+                            </p>
+                            <p class="mt-2 font-bold text-primary">$26.00</p>
+                        </div>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="flex flex-col flex-1 h-full gap-4 cursor-pointer rounded-xl min-w-80 group">
+                        <div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-xl flex flex-col overflow-hidden"
+                            data-alt="Rustic fruit cobbler with cream" style="
+                  background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuD_XhUrkyqDbazKLkgKq8YuVfsd0qLaqGOe3Wo4QsewiAfUtCX4pmlJaGVQKkWp2P2EzMlqQeNQ3uWPc_u6Q5l2L4ivnt_yWArXbnbLIq9tPyR07SE47u1rsP2KwsKCDwZvg3xGYTwCEb3XVQulaHWkf4_t1O_3M_46IkmMYkFlc3oRVN7oeKdhJ6iJwGWNS_5yAhYz-u_a5EVaFSriaj3IhCm5szijyqUfQquHjsojcjZ5JVOivuF1nUI4Gf6vk4ZJN3WF40GMpYg&quot;);
+                "></div>
+                        <div>
+                            <p class="text-lg font-bold leading-normal text-burgundy dark:text-cream">
+                                Heritage Berry Cobbler
+                            </p>
+                            <p class="text-sm font-normal leading-normal text-wood/70 dark:text-cream/70">
+                                Seasonal local berries with a brown butter crust and vanilla
+                                bean cream.
+                            </p>
+                            <p class="mt-2 font-bold text-primary">$12.00</p>
+                        </div>
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="flex flex-col flex-1 h-full gap-4 cursor-pointer rounded-xl min-w-80 group">
+                        <div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-xl flex flex-col overflow-hidden"
+                            data-alt="Grilled prime rib steak with herbs" style="
+                  background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuA_VsfluHZaitEkNy8JJx-xkuqrH-KsVwzGrFpdy9mmZMfGyl8dRzcfirsTmu7JSDPKz_G4hJlESh_Ogv2KTbu012M3ANpzWkowVq-wRRA8tcVnZXMepk6f0iu_u5XlNa7dGmPAG_CsuFi5F5txyPZsEJsp3K1NoLpAuDwWrZEEGPmeJW5t6_c_2_rnBgTcFAkoYlaVsRv2SkXjuZwFo-ThB6sTmeAznxKzbCNr-UUWKEySZ0KzDP0Z8tLsXaO8auR46XB3m0Nwya0&quot;);
+                "></div>
+                        <div>
+                            <p class="text-lg font-bold leading-normal text-burgundy dark:text-cream">
+                                Aged Prime Rib
+                            </p>
+                            <p class="text-sm font-normal leading-normal text-wood/70 dark:text-cream/70">
+                                28-day dry-aged beef, oak-grilled and served with heritage
+                                potatoes.
+                            </p>
+                            <p class="mt-2 font-bold text-primary">$42.00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer / Services Teaser -->
+    <footer class="grid grid-cols-1 gap-12 layout-content-container md:grid-cols-4 bg-[#fcf9f8] py-4 px-5">
+        <div class="flex flex-col gap-4">
+            <h3 class="text-xl font-bold text-[#cf3617]">La Table du Patrimoine</h3>
+            <p class="text-sm leading-relaxed text-cream/60">
+                Apporter la chaleur de la tradition à votre expérience culinaire moderne.
+                Depuis 1924.
+            </p>
+            <div class="flex gap-4 mt-2">
+                <span
+                    class="material-symbols-outlined cursor-pointer hover:text-[#cf3617] transition-colors">social_leaderboard</span>
+                <span
+                    class="material-symbols-outlined cursor-pointer hover:text-[#cf3617] transition-colors">photo_camera</span>
+                <span
+                    class="material-symbols-outlined cursor-pointer hover:text-[#cf3617] transition-colors">share</span>
+            </div>
+        </div>
+
+        <div>
+            <h4 class="font-bold mb-4 uppercase text-xs tracking-widest text-[#cf3617]/80">
+                Services
+            </h4>
+            <ul class="flex flex-col gap-2 text-sm text-cream/70">
+                <li><a class="hover:text-white" href="#">Dîner privé</a></li>
+                <li><a class="hover:text-white" href="#">Service traiteur pour mariages</a></li>
+                <li><a class="hover:text-white" href="#">Ateliers du patrimoine</a></li>
+                <li><a class="hover:text-white" href="#">Cartes cadeaux</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4 class="font-bold mb-4 uppercase text-xs tracking-widest text-[#cf3617]/80">
+                Nous rendre visite
+            </h4>
+            <p class="text-sm leading-relaxed text-cream/70">
+                123, Allée de la Tradition<br />
+                Quartier historique de la Vieille Ville<br />
+                Tél : (237) 653868787
+            </p>
+        </div>
+
+        <div>
+            <h4 class="font-bold mb-4 uppercase text-xs tracking-widest text-[#cf3617]/80">
+                Horaires
+            </h4>
+            <ul class="flex flex-col gap-2 text-sm text-cream/70">
+                <li class="flex justify-between">
+                    <span>Lun - Jeu</span> <span>17h - 22h</span>
+                </li>
+                <li class="flex justify-between">
+                    <span>Ven - Sam</span> <span>17h - 23h</span>
+                </li>
+                <li class="flex justify-between">
+                    <span>Dimanche</span> <span>10h - 21h</span>
+                </li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="/index.js"></script>
+</body>
+
+</html>
